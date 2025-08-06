@@ -1,0 +1,16 @@
+"use strict";
+let num1 = 11;
+let num2 = 22;
+let num3;
+let num4 = "10";
+let num5 = true;
+num3 = num1 + num2;
+console.log("cong:", num3);
+num3 = num1 - num2;
+console.log("tru:", num3);
+num3 = num1 * num2;
+console.log("nhan:", num3);
+num3 = num1 / num2;
+console.log("chia:", num3);
+let result = num4 + num5;
+console.log("num4 + num5 =", result);

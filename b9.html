@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body { font-family: Arial; margin: 50px; }
+        input { margin: 5px; padding: 5px; width: 220px; border-radius: 8px; }
+        button { margin: 5px; padding: 5px 10px; border-radius: 3px;}
+        #result { margin-top: 15px; font-weight: bold; }
+        h2 {
+            padding-left: 70px;
+        }
+        .calculator {
+            border: 2px solid #333; 
+            padding: 15px;
+            width: 250px;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>Máy tính</h2>
+            <input id="input1" type="text" placeholder="Số 1">
+            <input id="input2" type="text" placeholder="Số 2">
+        <br>
+        <button id="btnAdd">+</button>
+        <button id="btnSub">-</button>
+        <button id="btnMul">*</button>
+        <button id="btnDiv">/</button>
+        <button id="btnPow">^</button>
+        <button id="btnSqrt">√</button>
+        <button id="btnFact">!</button>
+        <div id="result"></div>
+    </div>
+    <script src="./b9.js"></script>
+</body>
+</html>
